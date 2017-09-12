@@ -1,5 +1,3 @@
-![Flow Chart](https://i.imgur.com/PY3nMxO.jpg)
-
 home.php
 	• Offers to report alert
 		○ Goes to report.php
