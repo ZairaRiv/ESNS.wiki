@@ -1,0 +1,30 @@
+![Flow Chart](https://i.imgur.com/PY3nMxO.jpg)
+
+home.php
+	• Offers to report alert
+		○ Goes to report.php
+
+report.php
+	• Resolves the user's position on the globe by asking the browser
+		○ If user declines to let the browser know position, do we 
+			§ Ask again?
+			§ Refuse the report?
+	• Could attempt to resolve the user's position via GeoIP service
+	• Once location is resolved, post lat/long to website 
+		○ Post to findschool.php
+
+findschool.php
+	• Using lat/long data, finds the closest school to that user and assigns them
+		○ Do we verify the location with the user?
+		○ What if the location is near two schools?  Such as Garfield/Alta Sierra/Buchanan?
+		○ 
+	• Once school is assigned to user
+		○ Go to atschool.php
+
+atschool.php
+	• Pulls up the school map on the user's phone, or a list.
+	• User touches buildings on the map / building in a list
+		○ Prompts to report as MYSELF or SHOOTER
+		○ User can repeat this as much as they want
+		○ People at school can see the shooter's location on the map as reported by other users
+
