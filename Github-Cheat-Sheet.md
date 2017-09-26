@@ -28,3 +28,6 @@ To switch back to the master branch
 Merge branch back in
 > git checkout master
 > git merge newBranchName
+
+More:
+https://www.youtube.com/results?search_query=quick+github+tutorial
