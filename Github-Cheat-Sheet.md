@@ -21,15 +21,18 @@ Add all files
 
 Create branch:  
 > git checkout -b newBranch
-	• This is shorthand for 
-		○ git branch newBranchName
-		○ git checkout newBranchName
+
+This is shorthand for 
+>git branch newBranchName
+
+> git checkout newBranchName
 
 To switch back to the master branch
 > git checkout Master
 
 Merge branch back in
 > git checkout master
+
 > git merge newBranchName
 
 More:
