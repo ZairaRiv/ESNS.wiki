@@ -1,5 +1,6 @@
 To clone github to your personal web space:
 > cd /var/www/yourname
+
 > git clone git@github.com:ZairaRiv/ESNS.git .    <-- don't forget this dot!!
 
 To get status
@@ -7,7 +8,9 @@ To get status
 
 To add a new file to the project and mark for upload
 > git add <filename>
+
 > git commit -m "a message explaining what I've done"
+
 > git push 
 
 Get updates
