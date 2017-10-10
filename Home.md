@@ -27,4 +27,5 @@ All users (student and faculty alike) are required to provide basic contact info
 Student must have mobile and/or laptop available in order to use the web application. 
 
 ## **3.3 Performance Requirements**
+Being a web application wi-fi or mobile data.
 Our web application is carefully coded so that it may waste the least amount of space, thus in case of emergency allowing the fastest amount of packet transfers to the user. 
