@@ -28,7 +28,9 @@ Student must have mobile and/or laptop available in order to use the web applica
 **3.2.1** Users shall be able to register themselves on the website.  
 **3.2.2** Users shall be able to make a report through the website.  
 **3.2.3** The server shall send a text message and email to users with a link of the website and alerting them of a shooter.  
-**3.2.4** The website should display the approximate location of the shooter.
+**3.2.4** The server shall use the user's coordinates to locate the user.
+**3.2.5** The website should display the approximate location of the shooter on a map.
+**3.2.6** The server shall alert the police department once reports have been made.
 
 ## **3.3 Performance Requirements**
 Being a web application wi-fi or mobile data.
