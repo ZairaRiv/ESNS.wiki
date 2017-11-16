@@ -18,7 +18,7 @@ Students are considered those who are actively attending the school. This does n
 Reports can be made by various ways. One way is for the student to directly report by clicking report button that will automatically send the information to be processed without being obvious to the perpetrator. This will send a report out to admin to look over and to notify the police. Once police are notified, other students and administrators will also be notified and the location of danger will also be shown to the student. Reports can also be made by the administrators, where the administrators follow a procedure similar to that of the student. Again, once police are notified students and administrators alike will be notified via text message and e-mail that there is a shooter present along with a link to the website. 
 
 
-# **Website Requirements**
+# **Website Functional Requirements**
 ## **Requirement 1.1**
 If shooter is present on campus, student/administration must be able to report his/her location. If a student is not on campus student may not report. Website will find location of school based on coordinates.
 
