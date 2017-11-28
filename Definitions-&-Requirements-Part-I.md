@@ -25,15 +25,25 @@ Student must have mobile and/or laptop available in order to use the web applica
 
 ## **3.2 Functional Requirements**  
 **3.2.1** Users shall be able to make a report through the website.  
-**3.2.2** The server shall send a text message and email to users with a link of the website and alerting them of a shooter.  
+
+**3.2.2** The server shall send a text message and email to users with a link of the website and alerting them of a shooter. 
+ 
 **3.2.3** The server shall use the user's coordinates to locate the user’s school. 
+
 **3.2.4** The website should display a list of buildings for the person to report shooter 
+
 **3.2.5** The website should display a list of buildings for the person to report their own location
+
 **3.2.6** The website should display the approximate location of the shooter on a map with respect to your own location.
+
 **3.2.7** The server shall be readily available for police to be able to better triangulate shooters location in real time. 
+
 **3.2.8** Users should be able to report other things like domestic abuse, grand theft auto (GTA), flooding, pipe leaks, etc in a similar fashion to that of the shootings report. 
+
 **3.2.9** Users should be able to report location without having to make a call and in an anonymous setting. 
+
 **3.2.10** Users (students and administration) alike should be able to contact the website managers in order to report problems with the website. This should be done via a contact box that will send an actual email to the websites gmail (esns.life@gmail.com) 
+
 **3.2.11** Users (students and administration)  should also be able to use an interactive map on the about us page to see school shootings since 2013.  
 
 
@@ -42,9 +52,14 @@ The most important requirement of our whole project is a nonfunctional requireme
 
 ## **3.4 Additional Requirements**
 The first requirements to be done are the functional requirements. However, these requirements should also be added over time to allow for a better performing website. 
+
 **3.4.1** Administrators should be able to look up a particular student in case of shooting. 
+
 **3.4.2** Families registered should also have access to see where their particular student is – only in case of an actual shooting taking place. Otherwise access will be denied. 
+
 **3.4.3** Students not on campus will not be allowed to make any reports.  
+
 **3.4.4** Map will be cropped in order to better fit the screen for the student view. 
+
 **3.4.5** Users will be allowed to ask for medical help.   
 
