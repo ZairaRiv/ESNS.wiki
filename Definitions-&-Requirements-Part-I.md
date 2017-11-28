@@ -43,8 +43,8 @@ The most important requirement of our whole project is a nonfunctional requireme
 ## **3.4 Additional Requirements**
 The first requirements to be done are the functional requirements. However, these requirements should also be added over time to allow for a better performing website. 
 **3.4.1** Administrators should be able to look up a particular student in case of shooting. 
-**3.4.1** Administrators should be able to look up a particular student in case of shooting. 
-**3.4.1** Administrators should be able to look up a particular student in case of shooting. 
-**3.4.1** Administrators should be able to look up a particular student in case of shooting. 
-
+**3.4.2** Families registered should also have access to see where their particular student is – only in case of an actual shooting taking place. Otherwise access will be denied. 
+**3.4.3** Students not on campus will not be allowed to make any reports.  
+**3.4.4** Map will be cropped in order to better fit the screen for the student view. 
+**3.4.5** Users will be allowed to ask for medical help.   
 
