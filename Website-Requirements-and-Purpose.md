@@ -19,6 +19,8 @@ Reports can be made by various ways. One way is for the student to directly repo
 
 
 # **Website Functional Requirements**
+Some of the requirements listed are to be implemented later on. 
+
 ## **Requirement 1.1**
 If shooter is present on campus, student/administration must be able to report his/her location. If a student is not on campus student may not report. Website will find location of school based on coordinates.
 
