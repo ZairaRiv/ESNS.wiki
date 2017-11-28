@@ -24,17 +24,56 @@ All users (student and faculty alike) are required to provide basic contact info
 Student must have mobile and/or laptop available in order to use the web application. 
 
 ## **3.2 Functional Requirements**  
-**3.2.1** Users shall be able to make a report through the website.  
-
-**3.2.2** The server shall send a text message and email to users with a link of the website and alerting them of a shooter. 
+**3.2.1** Users need to be able to pull up the website.
+          Description: Users need to manually use their phones to type in and get on the website, desktop or mobile phone.
  
-**3.2.3** The server shall use the user's coordinates to locate the user’s school. 
+          Scenario: Student is in any place in the school, they hear a gun shot and they should be able to pull out their
+          phone or their laptop and get into the website esns.life
 
-**3.2.4** The website should display a list of buildings for the person to report shooter 
+**3.2.1** Users shall be able to make a report through the website.  
+          Description: User will be able to manually click on the report button. 
+          Scenario: Once the user has their device out and website open, they can click on report. 
+
+**3.2.3** The server shall use the user's coordinates to locate the user’s school to narrow down where the user is. 
+          Description: User has to manually allow location to be grabbed from device. 
+          Scenario: User is taken to "Find Me" and allows the website to take his/her location 
+
+**3.2.3** User is directed to a list to clarify his/her school name. 
+          Description: User manually chooses a school. 
+          Scenario: Manually selected from a narrowed list of schools in their vacinity. 
+
+**3.2.4** The website should display a list of scenarios to report. 
+          Description: User must choose what event they want to report. 
+          Scenario: For example if a school shooter is on campus, select "Shooting." 
+
+**3.2.4** The website should display a list of buildings for the person to report shooter
+          Description: Report where the SHOOTER is 
+          Scenario: You are in the Library, but the shooter is in the USU report the USU. 
 
 **3.2.5** The website should display a list of buildings for the person to report their own location
+          Description: Report where YOU are
+          Scenario: You are in the Library, but the shooter is in the USU report the Library.
 
-**3.2.6** The website should display the approximate location of the shooter on a map with respect to your own location.
+**3.2.6** The website should display the exact location of the shooter on a map with respect to your own location.
+          Description: The map will display red for the shooter and green where you are. 
+          Scenario: You are in the Library, but the shooter is in the USU. The USU will show up in red and the Library 
+          in green. 
+
+       3.2.6.1 User should be able to repeat FR 3.2.4 and 3.2.5 if locations are updated. 
+          Description: If either you or the shooter changes locations. 
+          Scenario: You are in the Library, but the shooter is in the IT. 
+      
+**3.2.2** In both 3.2.6 and 3.2.6.1 Server must be updated. 
+          Description: 
+          Scenario: 
+
+
+**3.2.2** The server shall send a text message to users with a link of the website and alerting them of a shooter. This 
+          step requires a repeat of step 3.2.6 and 3.2.6.1 and 3.2.2
+          Description: User who has not reported, or needs to update their report via new link can report their location.
+          Scenario: You are in the Library, but the shooter is in the USU. The USU will show up in red and the Library 
+          in green. 
+
 
 **3.2.7** The server shall be readily available for police to be able to better triangulate shooters location in real time. 
 
@@ -46,6 +85,7 @@ Student must have mobile and/or laptop available in order to use the web applica
 
 **3.2.11** Users (students and administration)  should also be able to use an interactive map on the about us page to see school shootings since 2013.  
 
+**3.2.1** If user is not reporting and only being notified --- etc 
 
 ## **3.3 Performance Requirements**
 The most important requirement of our whole project is a nonfunctional requirement, the performance. Being a web application wi-fi or mobile data, our web application is carefully coded so that it may waste the least amount of space, thus in case of emergency allowing the fastest amount of packet transfers to the user. 
