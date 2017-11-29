@@ -27,12 +27,11 @@ Student must have mobile and/or laptop available in order to use the web applica
 **3.2.1** Users need to be able to pull up the website.
           **Description**: Users need to manually use their phones to type in and get on the website, desktop or mobile
             phone.
- 
           **Scenario**: Student is in any place in the school, they hear a gun shot and they should be able to pull out
            their phone or their laptop and get into the website esns.life
 
 **3.2.2** Users shall be able to make a report through the website.  
-          **Description**: User will be able to manually click on the report button. 
+           **Description**: User will be able to manually click on the report button. 
           **Scenario**: Once the user has their device out and website open, they can click on report. 
 
 **3.2.3** The server shall use the user's coordinates to locate the user’s school to narrow down where the user is. 
@@ -61,60 +60,65 @@ Student must have mobile and/or laptop available in order to use the web applica
           in green. 
 
        3.2.6.2.1 User should be able to repeat FR 3.2.4 and 3.2.5 if locations are updated. 
-          Description: If either you or the shooter changes locations. 
-          Scenario: You are in the Library, but the shooter is in the IT. 
+          **Description**: If either you or the shooter changes locations. 
+          **Scenario**: You are in the Library, but the shooter is in the IT. 
       
 **3.2.6.3** In both 3.2.6 and 3.2.6.1 Server must be updated. 
-          Description: 
-          Scenario: 
+          **Description**: User pushes new report to the website. 
+          **Scenario**: Server updates the SQL database, and pushes that information back to the display page. 
 
 
 **3.2.7** The server shall send a text message to users with a link of the website and alerting them of a shooter. This 
           step requires a repeat of step 3.2.6 and 3.2.6.1 and 3.2.2
-          Description: User who has not reported, or needs to update their report via new link can report their location.
-          Scenario: You are in the Library, but the shooter is in the USU. The USU will show up in red and the Library 
+          **Description**: User who has not reported, or needs to update their report via new link can report their location.
+          **Scenario**: You are in the Library, but the shooter is in the USU. The USU will show up in red and the Library 
           in green. 
 
 **3.2.8** Users should be able to report other events like domestic abuse, grand theft auto (GTA), flooding, pipe leaks, etc in a similar fashion to that of the shootings report. 
-     **3.2.8.1 Repeat 3.2.6.1 - 3.2.6.3 for this step 
-
-Admin Requirements 
+     **3.2.8.1** Repeat 3.2.6.1 - 3.2.6.3 for this step 
+ 
 **3.3 ** Administrators should manually pull the website up for usage. 
---Copy from first requirement of user 
-3.3.1 Admin will be able to click on the "Admin" button located on the homepage. 
-Description:
-Scenario:
+          **Description**: Users need to manually use their phones to type in and get on the website, desktop or mobile
+            phone.
+          **Scenario**: Student is in any place in the school, they hear a gun shot and they should be able to pull out
+           their phone or their laptop and get into the website esns.life
 
-3.3.2 Admin should use their credentials to login to the admin webpage. 
-Description: After the first login, system should automatically save their information for quicker login. 
-Scenario: User enters username and password and they check their browser settings to save their password and username. 
+**3.3.1** Admin will be able to click on the "Admin" button located on the homepage. 
+**Description**: Administrator uses their device to click on "Admin" on the main page. 
+**Scenario**: Administrator wants to view the whole map without it being cropped. 
 
-3.3.3 Admin has access to a full uncropped map of the campus to view all reports made
-Description:
-Scenario: 
+**3.3.2** Admin should use their credentials to login to the admin webpage. 
+**Description**: After the first login, system should automatically save their information for quicker login. 
+**Scenario**: User enters username and password and they check their browser settings to save their password and username. 
 
-3.3.4 Admin can clear all previous reports in order to reset the server. After they reset server the server should accept new reports after. 
-Description: 
-Scenario: 
+**3.3.3** Admin has access to a full uncropped map of the campus to view all reports made
+**Description**: After admin logs in this should be the first thing displayed. 
+**Scenario**: Administrator wants to view the uncropped version of the map that is displayed to the student to view all reports made not just in respect to the user. 
 
-3.3.5 Administrators can also guide themselves back to the home page
-Description: 
-Scenario:
+**3.3.4** Admin can clear all previous reports in order to reset the server. After they reset server the server should accept new reports after. 
+**Description**: Once the admin clicks on "Clear all reports" the map should no longer display any red or green on the map. 
+**Scenario**: The event is over and no longer needs to display information. 
 
-3.3.6 Admin can also disable/enable emergency mode. 
-Description: 
-Scenario:
+**3.3.5** Administrators can also guide themselves back to the home page
+**Description**: Administrator wants to display the report page. 
+**Scenario**: Administrator wants to make a new or updated report, or just view contact or about us page. 
 
-3.3.7 There should also be a log out button for administrator page. 
-Description: 
-Scenario:
+**3.3.6** Admin can also disable/enable emergency mode. 
+**Description**: Administrator wants to turn or emergency mode to view reports, or turn off reports so no more reports can be made.  
+**Scenario**: Administrator wants emergency mode on the website, which removes the main picture so that it saves space and thus increases time. 
+
+**3.3.7** There should also be a log out button for administrator page. 
+**Description**: Administrator wants to log out so their admin control is not readily viewable. 
+**Scenario**: Administrator wants to prevent other bystanders from seeing the full map. 
  
 
-
-
 **3.2.10** Users (students and administration) alike should be able to contact the website managers in order to report problems with the website. This should be done via a contact box that will send an actual email to the websites gmail (esns.life@gmail.com) 
+**Description**: Administrator wants to report an issue they previously had with the website. 
+**Scenario**: Administrator couldn't click on report, and wants to report this issue for further inspection in case of other emergencies. 
 
 **3.2.11** Users (students and administration)  should also be able to use an interactive map on the about us page to see school shootings since 2013.  
+**Description**: User wants to know more about shootings in the US
+**Scenario**: User can click on about us and see an interactive map with shootings that have happened in the US since 2013
 
 ## **3.3 Performance Requirements**
 The most important requirement of our whole project is a nonfunctional requirement, the performance. Being a web application wi-fi or mobile data, our web application is carefully coded so that it may waste the least amount of space, thus in case of emergency allowing the fastest amount of packet transfers to the user. 
@@ -122,14 +126,21 @@ The most important requirement of our whole project is a nonfunctional requireme
 ## **3.4 Additional Requirements**
 The first requirements to be done are the functional requirements. However, these requirements should also be added over time to allow for a better performing website. 
 
-**3.4.1** Administrators should be able to look up a particular student in case of shooting. 
+**3.4.1** Administrators should be able to look up a particular student in case of shooting. This should only be allowed during or right after an emergency. 
+**Description**:  Administrator wants to view student named "X" last name "Y" 
+**Scenario**:  Administrator should be able to search the last reported whereabouts of "Y, X" 
 
 **3.4.2** Families registered should also have access to see where their particular student is – only in case of an actual shooting taking place. Otherwise access will be denied. 
+**Description**:  Family member wants to search student "Alabama, Arkansas" during an emergency.  
+**Scenario**:  Shooting is taking place and Mom wants to know if Arkansas is okay, they should be able to search and located her daughter.
 
 **3.4.3** Students not on campus will not be allowed to make any reports.   
+**Description**:  Student not on campus will be allowed to directly view map, but not make any reports. 
+**Scenario**:  Student is at home, and receives a notification. They should not be allowed to make any reports by disabling their report button. 
 
-**3.4.5** Users will be allowed to ask for medical help.   
-
+**3.4.4** Users will be allowed to ask for medical help.   
+**Description**:  Student should be allowed to ask for medical help if they or someone else is injured as long as they know their location. 
+**Scenario**:  Student is injured during the event and needs a paramedic. They or someone else should be able to request an ambulance. 
 
 
 
