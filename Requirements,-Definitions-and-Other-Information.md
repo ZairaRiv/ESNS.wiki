@@ -45,7 +45,7 @@ Student must have mobile and/or laptop available in order to use the web applica
 **3.2.4** The website should display a list of scenarios to report. 
           Description: User must choose what event they want to report. 
           Scenario: For example if a school shooter is on campus, select "Shooting." 
-
+All of these are part of shooter reqs 
 **3.2.4** The website should display a list of buildings for the person to report shooter
           Description: Report where the SHOOTER is 
           Scenario: You are in the Library, but the shooter is in the USU report the USU. 
@@ -73,19 +73,46 @@ Student must have mobile and/or laptop available in order to use the web applica
           Description: User who has not reported, or needs to update their report via new link can report their location.
           Scenario: You are in the Library, but the shooter is in the USU. The USU will show up in red and the Library 
           in green. 
+Add
+**3.2.8** Users should be able to report other events like domestic abuse, grand theft auto (GTA), flooding, pipe leaks, etc in a similar fashion to that of the shootings report. 
+
+Admin Requirements 
+**3.3 ** Administrators should manually pull the website up for usage. 
+--Copy from first requirement of user 
+3.3.1 Admin will be able to click on the "Admin" button located on the homepage. 
+Description:
+Scenario:
+
+3.3.2 Admin should use their credentials to login to the admin webpage. 
+Description: After the first login, system should automatically save their information for quicker login. 
+Scenario: User enters username and password and they check their browser settings to save their password and username. 
+
+3.3.3 Admin has access to a full uncropped map of the campus to view all reports made
+Description:
+Scenario: 
+
+3.3.4 Admin can clear all previous reports in order to reset the server. After they reset server the server should accept new reports after. 
+Description: 
+Scenario: 
+
+3.3.5 Administrators can also guide themselves back to the home page
+Description: 
+Scenario:
+
+3.3.6 Admin can also disable/enable emergency mode. 
+Description: 
+Scenario:
+
+3.3.7 There should also be a log out button for administrator page. 
+Description: 
+Scenario:
+ 
 
 
-**3.2.7** The server shall be readily available for police to be able to better triangulate shooters location in real time. 
-
-**3.2.8** Users should be able to report other things like domestic abuse, grand theft auto (GTA), flooding, pipe leaks, etc in a similar fashion to that of the shootings report. 
-
-**3.2.9** Users should be able to report location without having to make a call and in an anonymous setting. 
 
 **3.2.10** Users (students and administration) alike should be able to contact the website managers in order to report problems with the website. This should be done via a contact box that will send an actual email to the websites gmail (esns.life@gmail.com) 
 
 **3.2.11** Users (students and administration)  should also be able to use an interactive map on the about us page to see school shootings since 2013.  
-
-**3.2.1** If user is not reporting and only being notified --- etc 
 
 ## **3.3 Performance Requirements**
 The most important requirement of our whole project is a nonfunctional requirement, the performance. Being a web application wi-fi or mobile data, our web application is carefully coded so that it may waste the least amount of space, thus in case of emergency allowing the fastest amount of packet transfers to the user. 
@@ -97,9 +124,7 @@ The first requirements to be done are the functional requirements. However, thes
 
 **3.4.2** Families registered should also have access to see where their particular student is – only in case of an actual shooting taking place. Otherwise access will be denied. 
 
-**3.4.3** Students not on campus will not be allowed to make any reports.  
-
-**3.4.4** Map will be cropped in order to better fit the screen for the student view. 
+**3.4.3** Students not on campus will not be allowed to make any reports.   
 
 **3.4.5** Users will be allowed to ask for medical help.   
 
@@ -127,52 +152,3 @@ Students are considered those who are actively attending the school. This does n
 
 ## **Reports**
 Reports can be made by various ways. One way is for the student to directly report by clicking report button that will automatically send the information to be processed without being obvious to the perpetrator. This will send a report out to admin to look over and to notify the police. Once police are notified, other students and administrators will also be notified and the location of danger will also be shown to the student. Reports can also be made by the administrators, where the administrators follow a procedure similar to that of the student. Again, once police are notified students and administrators alike will be notified via text message and e-mail that there is a shooter present along with a link to the website. 
-
-
-# **Website Functional Requirements**
-Some of the requirements listed are to be implemented later on. 
-
-## **Requirement 1.1**
-If shooter is present on campus, student/administration must be able to report his/her location. If a student is not on campus student may not report. Website will find location of school based on coordinates.
-
-## **Requirement 1.2**
-Once location is reported, this goes to an SQL database that saves this location and pushes it back to the website using PHP to report location. 
-
-## **Requirement 1.3**
-Report button submission will trigger an email or an SMS warning that is sent to all students registered in the same school to view map tailored to their specific location. 
-
-## **Requirement 1.4**
-To view the map of reports for students it is a map cut down to fit their screen. For administration it is a full size view of the map. 
-
-## **Requirement 1.5**
-Student can also report else, which allows them to report things like domestic violence, rape, stalking, flooding, grand theft auto and pipe bursts. 
-
-## **Requirement 1.6**
-If Domestic Violence is reported and incident has just occurred student will be able to select his/her current location and then guided to 9-1-1. 
-
-## **Requirement 1.7**
-If Domestic Violence is reported and incident has not just recently occurred, website will prompt different questions based on form CalEMA 2-502 from the CA police reports. 
-
-## **Requirement 1.8**
-If Rape is reported and incident has just occurred student will be able to select his/her current location and then guided to 9-1-1. Where the incident must have been reported this way within 12 hours of the original time of incident.  
-
-## **Requirement 1.9**
-If Rape is reported and incident has not recently occurred, website will prompt different questions based on form CalEMA 2-502 from the CA police reports. If incident is less than 48 hours from when it happened, student will be given several things to follow. 
-
-## **Requirement 1.10**
-If flooding is reported via report else button, student will be prompted to select location.
-
-## **Requirement 1.11**
-If grand theft auto is reported if the incident has just occurred student will be able to select his/her current location and then guided to 9-1-1
-
-## **Requirement 1.12**
-If student is reporting grand theft auto after it will ask for your location and prompt you to fill out form 
-
-## **Requirement 1.13**
-If pipe burst is reported via report else button, student will be prompted to select location. 
-
-## **Requirement 2.1**
-Main page of the website also features a contact us button which allows users to enter issues and feedback in regard to the website. 
-
-## **Requirement 3.1**
-About us page gives a short description of the website. 
